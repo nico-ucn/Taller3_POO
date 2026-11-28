@@ -34,6 +34,5 @@ El proyecto sigue la estructura estándar de Eclipse con el código fuente organ
 ## Instrucciones de ejecución y testeo
 1. Clonar el repositorio:
    ```bash
-   git clone [https://github.com/nico-ucn/Taller3_POO.git](https://github.com/nico-ucn/Taller3_POO.git)
-
+   git clone https://github.com/nico-ucn/Taller3_POO.git
 
