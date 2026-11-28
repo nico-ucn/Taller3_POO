@@ -36,3 +36,8 @@ El proyecto sigue la estructura estándar de Eclipse con el código fuente organ
 1. Clonar el repositorio:
    ```bash
    git clone https://github.com/nico-ucn/Taller3_POO.git
+
+2. Importar el proyecto en Eclipse IDE (*File > Open Projects from File System...* o *Import > Existing Projects into Workspace*).
+3. Verificar que los archivos `Monstruos.txt` y `Registros.txt` estén ubicados en la carpeta raíz del proyecto (al mismo nivel que `src/`).
+4. Ejecutar el archivo `src/taller03/Main.java` (*Run As > Java Application*).
+5. Para testear en consola: ingresar un nombre de usuario válido (sin `;` ni vacío) y navegar por las opciones numeradas del menú principal (`1` a `6`) y `0` para volver en los submenús.
