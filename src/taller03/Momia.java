@@ -1,38 +1,61 @@
 package taller03;
 
+/**
+ * Representa un monstruo de tipo Momia con longitud de vendajes,
+ * capaz de regenerarse y enfurecerse.
+ */
 public class Momia extends Monstruo implements Regenerable, Furioso {
-	private int longitudVendajes;
-	
-	
-	
+    private int longitudVendajes;
 
-	public Momia(int vida, int velocidad, int fuerza, int resistencia, int longitudVendajes) {
-		super("Momia", vida, velocidad, fuerza, resistencia);
-		this.longitudVendajes = longitudVendajes;
-	}
+    /**
+     * Construye una Momia con sus estadisticas base y longitud de vendajes.
+     */
+    public Momia(int vida, int velocidad, int fuerza, int resistencia, int longitudVendajes) {
+        super("Momia", vida, velocidad, fuerza, resistencia);
+        this.longitudVendajes = longitudVendajes;
+    }
 
-	@Override
+    /**
+     * Ejecuta la habilidad de furia de la momia.
+     * return Mensaje descriptivo de la accion.
+     */
+    @Override
     public String enfurecerse() {
         return "¡La momia se llena de furia!";
     }
 
-	@Override
+    /**
+     * Ejecuta la habilidad de regeneracion de la momia.
+     * return Mensaje descriptivo de la accion.
+     */
+    @Override
     public String regenerarse() {
         return "¡La momia usa la habilidad de regenerarse!";
     }
 
-	@Override
+    /**
+     * Permite que el minijuego visite a la momia para calcular su potencial.
+     * return Potencial de la momia en el minijuego.
+     */
+    @Override
     public double aceptar(VisitorMinijuego visitor) {
         return visitor.visitar(this);
     }
-	
 
-	@Override
+    /**
+     * Retorna el resumen de atributos base mas la longitud de vendajes.
+     * return Texto con las estadisticas de la momia.
+     */
+    @Override
     public String obtenerResumenAtributos() {
-        return tipo + " | Vida " + vida + " | Vel " + velocidad + " | Fue " + fuerza + " | Res " + resistencia +  " | Vendajes " + longitudVendajes;
+        return tipo + " | Vida " + vida + " | Vel " + velocidad + " | Fue " + fuerza + " | Res " + resistencia + " | Vendajes " + longitudVendajes;
     }
-	public int getLongitudVendajes() {
+
+    /**
+     * Retorna la longitud de vendajes de la momia.
+     * return Longitud en metros.
+     */
+    public int getLongitudVendajes() {
         return longitudVendajes;
     }
-
 }
